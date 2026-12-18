@@ -1,3 +1,4 @@
-export const SUPABASE_URL = "https://seuprojeto.supabase.co";
 
-export const SUPABASE_ANON_KEY = "sua-chave-publica-aqui";
+export const SUPABASE_URL = "https://qyhatelllcrnshuppsux.supabase.co";
+
+export const SUPABASE_ANON_KEY = "sb_publishable_ZwlAbLugQvya2XIQ6tSN7Q_asaMseuB";
