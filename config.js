@@ -1,4 +1,3 @@
+export const SUPABASE_URL = "https://qeelttoyevcbtumldzhem.supabase.co";
 
-export const SUPABASE_URL = "https://qyhatelllcrnshuppsux.supabase.co";
-
-export const SUPABASE_ANON_KEY = "sb_publishable_ZwlAbLugQvya2XIQ6tSN7Q_asaMseuB";
+export const SUPABASE_ANON_KEY = "SUA_NOVA_CHAVE_SB_PUBLISHABLE";
